@@ -12,7 +12,7 @@
     <artifactId>dependency-injection-demo</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>dependency-injection-demo</name>
-    <description>dependency-injection-demo</description>
+    <description>Educational Spring Boot demo comparing constructor, setter, and field dependency injection.</description>
     <url/>
     <licenses>
         <license/>
